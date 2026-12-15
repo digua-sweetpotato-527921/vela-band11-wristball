@@ -1,0 +1,46 @@
+{
+  "item": {
+    "id": "com.sweetpotato.wristball",
+    "restype": "quick_app",
+    "name": "歪歪小球",
+    "description": "适用于小米手环11全系（除未发布的Pro外）的体感小游戏，通过倾斜手腕来控制小球在迷宫内游走，避开陷阱，找到终点。\n\n地图纯随机生成，如果觉得当前地图无趣的话，可以点击换图按钮来更换地图，地图难度会随着关卡数的推进而增加。\n\n小球掉入陷阱、到达终点、按钮点击均有振动反馈。\n\n十分建议您在游玩前先找到一个比较舒服的姿势后点击校准按钮，然后再游玩游戏。如游戏过程中感到小球运动不跟手，可以再次点击校准按钮来校准陀螺仪角度。\n\n⚠️⚠️⚠️此小程序仅在小米手环11上通过实机测试，其他设备的兼容性未知，非手环11请不要下载安装。",
+    "preview": [
+      "media/33316.png",
+      "media/33315.png",
+      "media/33323.png",
+      "media/33321.png",
+      "media/33322.png"
+    ],
+    "icon": "media/33318.png",
+    "cover": "media/33317.png",
+    "author": [
+      {
+        "name": "bandbbs_2456813",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmb11": {
+      "version": "0.1.0-r",
+      "file_name": "downloads/歪歪小球-v0.1.0-r.rpk",
+      "versionCode": 1
+    },
+    "xmb11nfc": {
+      "version": "0.1.0-r",
+      "file_name": "downloads/歪歪小球-v0.1.0-r.rpk",
+      "versionCode": 1
+    }
+  },
+  "ext": {
+    "pluginInstall": {
+      "plugin": "Azki Server",
+      "fallback": "download",
+      "data": {
+        "rid": "5279211145"
+      }
+    },
+    "enableAstroBoxCreatorFeatures": true
+  }
+}
