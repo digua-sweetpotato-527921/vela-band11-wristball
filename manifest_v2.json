@@ -25,12 +25,24 @@
     "xmb11": {
       "version": "0.1.0-r",
       "file_name": "downloads/歪歪小球-v0.1.0-r.rpk",
-      "versionCode": 1
+      "versionCode": 1,
+      "updatelogs": [
+        {
+          "version": "0.1.0-r",
+          "content": "首版本发布"
+        }
+      ]
     },
     "xmb11nfc": {
       "version": "0.1.0-r",
       "file_name": "downloads/歪歪小球-v0.1.0-r.rpk",
-      "versionCode": 1
+      "versionCode": 1,
+      "updatelogs": [
+        {
+          "version": "0.1.0-r",
+          "content": "首版本发布"
+        }
+      ]
     }
   },
   "ext": {
