@@ -12,7 +12,7 @@
       "media/33322.png"
     ],
     "icon": "media/33318.png",
-    "cover": "media/33317.png",
+    "cover": "media/33327.png",
     "author": [
       {
         "name": "bandbbs_2456813",
@@ -52,7 +52,6 @@
       "data": {
         "rid": "5279211145"
       }
-    },
-    "enableAstroBoxCreatorFeatures": true
+    }
   }
 }
